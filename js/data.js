@@ -20,14 +20,14 @@
 const COMPLEX = {
   name: 'ЖК «КОДРЫ»',
   totalApartments: 200,
-  currency: '€',
+  currency: 'Р',
   contacts: {
-    phone: '+373 60 123-456',
-    phoneHref: '+37360123456',
+    phone: '+79911449124',
+    phoneHref: '+79911449124',
     email: 'sales@kodry.md',
-    address: 'г. Кишинёв, ул. Кодрянская, 1',
+    address: 'г. Таруса',
     hours: 'Ежедневно, 09:00–19:00',
-    whatsapp: 'https://wa.me/37360123456',
+    whatsapp: '-',
     telegram: 'https://t.me/kodry_estate'
   },
   houses: [

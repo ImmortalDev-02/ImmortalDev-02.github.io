@@ -1,40 +1,317 @@
 <!DOCTYPE html>
-<html>
+<html lang="ru">
 <head>
-	<meta charset="utf-8">
-	<title>ImmortalDev</title>
-
-	<link href="https://fonts.googleapis.com/css?family=Tenor+Sans" rel="stylesheet">
-	<link href="https://fonts.googleapis.com/css?family=Cormorant+Garamond" rel="stylesheet">
-
-	<link rel="stylesheet" type="text/css" href="styles/reset.css">
-	<link rel="stylesheet" type="text/css" href="styles/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ЖК «КОДРЫ» — жилой комплекс из четырёх домов</title>
+  <meta name="description" content="ЖК «КОДРЫ» — камерный жилой комплекс из четырёх домов: 200 квартир, парк, тихие дворы без машин. Свободные квартиры, площади и цены.">
+  <meta name="theme-color" content="#16302a">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Prata&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
-	<div class="cover">
-		<div class="overlay">
-			<div class="header">
-				<p class="header-logo">ImmortalDev</p>
-				<a href="" class="header-link">Гейм хакинг и многое другое.</a>
-			</div>
-			<div class="cover-title">ПОРТФОЛИО: Прикладные программы, читы, сервера, сайты.</div>
-			<p class="cover-authors">Автор: Никита Воробьёв aka ImmortalDev</p>
-		</div>
-	</div>
+  <a class="skip-link" href="#flats">Перейти к свободным квартирам</a>
 
-	<div class="section">
-		<h3 class="text-title">Обо мне</h3>
-	 	<p class="text-highlight">
-			Меня зовут Никита, я программист самоучка. Я занимаюсь написанием прикладных программ,
-			гейм-хакингом, веб-разработкой, написанием модов для SAMP серверов. Раньше я занимался ОСдевом и геймдевом.
-			На данной странице вы можете посмотреть троицу моих крупных и не очень проектов. Сайт будет дорабатываться и пополняться.
-		</p>
-		<h3 class="text-title">Мои проекты</h3>
-	 	<img class="image" src="images/image2.jpg">
-		<br><br><br><br>
-		<a href="" class="program-link">HackerTools     </a>
-		<a href="" class="program-link">Чит для SAMP 0.3.7     </a>
-		<a href="" class="program-link">SAMP 0.3.7 RP Сервер    </a>
- 	</div>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="ЖК «КОДРЫ» — на главную">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 21v-7"/>
+            <path d="M12 14c-3.6 0-6.2-2.5-6.2-5.7C5.8 5.1 8.5 2.7 12 2.7s6.2 2.4 6.2 5.6c0 3.2-2.6 5.7-6.2 5.7Z"/>
+            <path d="M9 21h6"/>
+          </svg>
+        </span>
+        <span class="logo-text">
+          <span class="logo-name">КОДРЫ</span>
+          <span class="logo-sub">жилой комплекс</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="primaryNav" aria-label="Основная навигация">
+        <a class="nav-link" href="#about">О комплексе</a>
+        <a class="nav-link" href="#houses">Дома</a>
+        <a class="nav-link" href="#flats">Квартиры</a>
+        <a class="nav-link" href="#contacts">Контакты</a>
+        <a class="nav-phone" href="tel:+37360123456">+373 60 123-456</a>
+      </nav>
+
+      <div class="header-side">
+        <a class="btn btn-small btn-light" href="#flats">Подобрать квартиру</a>
+        <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="primaryNav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="container hero-content">
+        <p class="hero-eyebrow"><span class="hero-dot" aria-hidden="true"></span> Квартал на краю старого парка</p>
+        <h1 class="hero-title" id="heroTitle">Жилой комплекс<br><span>КОДРЫ</span></h1>
+        <p class="hero-lead">Четыре дома по пятьдесят квартир, тихие дворы без машин и вид на старые дубы — в десяти минутах от центра города.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#flats">
+            Свободные квартиры
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16"/><path d="m14 6 6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#contacts">Связаться с нами</a>
+        </div>
+      </div>
+
+      <div class="container hero-footer">
+        <dl class="hero-stats">
+          <div class="hero-stat">
+            <dt>дома в квартале</dt>
+            <dd>4</dd>
+          </div>
+          <div class="hero-stat">
+            <dt>квартир всего</dt>
+            <dd>200</dd>
+          </div>
+          <div class="hero-stat">
+            <dt>свободно сейчас</dt>
+            <dd><span data-total-free>—</span></dd>
+          </div>
+        </dl>
+        <a class="hero-scroll" href="#about">
+          <span>Листайте вниз</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16"/><path d="m6 14 6 6 6-6"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <section class="section section-about" id="about" aria-labelledby="aboutTitle">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p class="kicker"><span>01</span> О комплексе</p>
+            <h2 id="aboutTitle">Город заканчивается.<br>Начинается лес.</h2>
+            <p class="lead-text">«КОДРЫ» — камерный квартал из четырёх домов, названный в честь старых кодр, которые начинаются сразу за участком. Мы сохранили каждое взрослое дерево и спланировали дворы так, чтобы машины оставались за их пределами.</p>
+            <p>Дома сданы и заселены: приезжайте, чтобы постоять на балконе, пройтись по двору и выбрать квартиру — с готовой отделкой или свободной планировкой под себя.</p>
+
+            <ul class="about-facts">
+              <li><strong>4</strong><span>дома<br>в квартале</span></li>
+              <li><strong>200</strong><span>квартир<br>от 34 м²</span></li>
+              <li><strong>2 га</strong><span>парка<br>внутри</span></li>
+              <li><strong>10</strong><span>минут<br>до центра</span></li>
+            </ul>
+          </div>
+
+          <ul class="feature-list">
+            <li class="feature reveal">
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4"/><path d="M12 7c-4 0-7 2.8-7 6.2 0 3.2 3 5.8 7 5.8s7-2.6 7-5.8C19 9.8 16 7 12 7Z"/><path d="M12 19v3"/><path d="M8 22h8"/></svg>
+              </span>
+              <h3>Парк вместо забора</h3>
+              <p>Два гектара старых деревьев, прогулочные дорожки и детская площадка в тени крон.</p>
+            </li>
+            <li class="feature reveal">
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg>
+              </span>
+              <h3>Двор без машин</h3>
+              <p>Гостевые парковки и подземный паркинг — на въезде в квартал, внутри только пешеходные дорожки.</p>
+            </li>
+            <li class="feature reveal">
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="4"/><path d="m11 11 9 9"/><path d="m15.5 15.5 2-2"/><path d="m18 18 2-2"/></svg>
+              </span>
+              <h3>Дома сданы</h3>
+              <p>Ключи в день сделки. В квартирах — стяжка, разводка коммуникаций и остеклённые лоджии.</p>
+            </li>
+            <li class="feature reveal">
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5 5-2Z"/></svg>
+              </span>
+              <h3>Всё рядом</h3>
+              <p>Школа, детский сад, поликлиника и рынок — в радиусе пятнадцати минут пешком.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-houses" id="houses" aria-labelledby="housesTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="kicker"><span>02</span> Дома</p>
+            <h2 id="housesTitle">Четыре дома, один двор</h2>
+          </div>
+          <p class="section-sub">В каждом доме десять этажей и ровно пятьдесят квартир. Выберите дом, чтобы посмотреть, что в нём свободно прямо сейчас.</p>
+        </div>
+
+        <div class="houses-grid" id="housesGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section-flats" id="flats" aria-labelledby="flatsTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="kicker"><span>03</span> Квартиры</p>
+            <h2 id="flatsTitle">Свободные квартиры</h2>
+          </div>
+          <p class="section-sub">Наличие обновляет отдел продаж. Забронировать квартиру можно на 48 часов — позвоните или оставьте заявку.</p>
+        </div>
+
+        <div class="filters reveal">
+          <div class="house-tabs" id="houseTabs" role="tablist" aria-label="Выбор дома"></div>
+
+          <div class="filter-row">
+            <div class="chip-group" id="roomsFilter" role="group" aria-label="Количество комнат"></div>
+
+            <label class="search-field">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+              <span class="visually-hidden">Поиск по номеру квартиры</span>
+              <input type="search" id="flatSearch" placeholder="Номер квартиры, например 12" inputmode="numeric" autocomplete="off">
+            </label>
+
+            <label class="sort-field">
+              <span class="visually-hidden">Сортировка</span>
+              <select id="sortSelect">
+                <option value="number">Сначала по номеру</option>
+                <option value="area-asc">Площадь: по возрастанию</option>
+                <option value="area-desc">Площадь: по убыванию</option>
+                <option value="price-asc">Цена: по возрастанию</option>
+                <option value="price-desc">Цена: по убыванию</option>
+              </select>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </label>
+          </div>
+        </div>
+
+        <div id="flatsPanel" role="tabpanel" aria-label="Свободные квартиры" tabindex="0">
+          <div class="flats-bar">
+            <p class="flats-count" id="flatsCount" role="status" aria-live="polite"></p>
+            <button class="link-reset" id="resetFilters" type="button" hidden>Сбросить фильтры</button>
+          </div>
+
+          <div class="flats-grid" id="flatsGrid"></div>
+
+          <div class="empty-state" id="flatsEmpty" hidden>
+            <p>По этому запросу свободных квартир не нашлось.</p>
+            <button class="btn btn-outline" type="button" data-reset>Показать все квартиры</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-contacts" id="contacts" aria-labelledby="contactsTitle">
+      <div class="container contacts-grid">
+        <div class="contacts-copy reveal">
+          <p class="kicker kicker-light"><span>04</span> Контакты</p>
+          <h2 id="contactsTitle">Приезжайте<br>смотреть</h2>
+          <p class="contacts-lead">Офис продаж работает ежедневно. Позвоните или оставьте заявку — менеджер перезвонит в течение рабочего дня и забронирует квартиру на 48 часов.</p>
+
+          <ul class="contact-list">
+            <li>
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6.8 3.5h2l1.5 4-2 1.5a12.5 12.5 0 0 0 5.7 5.7l1.5-2 4 1.5v2a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.8 5.7a2 2 0 0 1 2-2.2Z"/></svg>
+              </span>
+              <span class="contact-body">
+                <span class="contact-label">Телефон</span>
+                <a href="tel:+37360123456">+373 60 123-456</a>
+              </span>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+              </span>
+              <span class="contact-body">
+                <span class="contact-label">Почта</span>
+                <a href="mailto:sales@kodry.md">sales@kodry.md</a>
+              </span>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              </span>
+              <span class="contact-body">
+                <span class="contact-label">Адрес</span>
+                <span>г. Кишинёв, ул. Кодрянская, 1</span>
+              </span>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              </span>
+              <span class="contact-body">
+                <span class="contact-label">Офис продаж</span>
+                <span>Ежедневно, 09:00–19:00</span>
+              </span>
+            </li>
+          </ul>
+
+          <div class="contact-actions">
+            <a class="btn btn-outline-light" href="https://wa.me/37360123456" target="_blank" rel="noopener">WhatsApp</a>
+            <a class="btn btn-outline-light" href="https://t.me/kodry_estate" target="_blank" rel="noopener">Telegram</a>
+          </div>
+        </div>
+
+        <form class="lead-form reveal" id="leadForm" novalidate>
+          <h3>Записаться на просмотр</h3>
+          <p class="form-sub">Оставьте телефон — перезвоним и подберём удобное время.</p>
+
+          <div class="field">
+            <label for="leadName">Имя</label>
+            <input id="leadName" name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться" required>
+          </div>
+          <div class="field">
+            <label for="leadPhone">Телефон</label>
+            <input id="leadPhone" name="phone" type="tel" autocomplete="tel" placeholder="+373 ___-__-___" required>
+          </div>
+          <div class="field">
+            <label for="leadFlat">Интересует квартира <span class="optional">— необязательно</span></label>
+            <input id="leadFlat" name="flat" type="text" placeholder="Дом и номер квартиры">
+          </div>
+          <div class="field">
+            <label for="leadMessage">Комментарий <span class="optional">— необязательно</span></label>
+            <textarea id="leadMessage" name="message" rows="3" placeholder="Например: хочу квартиру с видом на парк"></textarea>
+          </div>
+
+          <button class="btn btn-primary btn-block" type="submit">Отправить заявку</button>
+          <p class="form-status" id="formStatus" role="status"></p>
+          <p class="form-legal">Отправка откроет ваш почтовый клиент. Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="logo logo-footer" href="#top" aria-label="ЖК «КОДРЫ» — наверх">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 21v-7"/>
+            <path d="M12 14c-3.6 0-6.2-2.5-6.2-5.7C5.8 5.1 8.5 2.7 12 2.7s6.2 2.4 6.2 5.6c0 3.2-2.6 5.7-6.2 5.7Z"/>
+            <path d="M9 21h6"/>
+          </svg>
+        </span>
+        <span class="logo-text">
+          <span class="logo-name">КОДРЫ</span>
+          <span class="logo-sub">жилой комплекс</span>
+        </span>
+      </a>
+
+      <nav class="footer-nav" aria-label="Навигация в подвале">
+        <a href="#about">О комплексе</a>
+        <a href="#houses">Дома</a>
+        <a href="#flats">Квартиры</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <p class="footer-meta">© ЖК «КОДРЫ». Информация на сайте не является публичной офертой.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
 </body>
 </html>
